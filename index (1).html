@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eee9df">
+<title>The January Edition — 13 January 2027</title>
+<meta name="description" content="A new chapter for Shilpa & Vineeth. Wednesday, 13 January 2027 · Kerala.">
+<meta property="og:title" content="The January Edition — Shilpa & Vineeth">
+<meta property="og:description" content="A new chapter for Shilpa Sheeja Raj Hari & Vineeth Kumar. Wednesday, 13 January 2027 · Kerala.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-outer: #c9c4b9;
+    --paper: #eee9df;
+    --panel: #e2dbce;
+    --white: #f7f4ed;
+    --ink: #201f1b;
+    --muted: #686258;
+    --red: #9b342d;
+    --red-soft: rgba(155, 52, 45, 0.11);
+    --gold: #c49a45;
+    --line: rgba(32, 31, 27, 0.24);
+  }
+  [data-theme="evening"] {
+    --bg-outer: #171614;
+    --paper: #22201d;
+    --panel: #2c2925;
+    --white: #1c1a18;
+    --ink: #f0ebe1;
+    --muted: #b3aa9c;
+    --red: #e06d62;
+    --red-soft: rgba(224, 109, 98, 0.16);
+    --gold: #dfb664;
+    --line: rgba(240, 235, 225, 0.22);
+  }
+  [data-theme="proof"] {
+    --bg-outer: #d5d7d4;
+    --paper: #faf9f6;
+    --panel: #eef0ed;
+    --white: #ffffff;
+    --ink: #181a1c;
+    --muted: #5a6065;
+    --red: #b23a2c;
+    --red-soft: rgba(178, 58, 44, 0.09);
+    --gold: #b88b32;
+    --line: rgba(24, 26, 28, 0.2);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg-outer);
+    color: var(--ink);
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  button, a.btn { font: inherit; }
+  .sheet {
+    width: min(100%, 960px);
+    margin: 26px auto;
+    padding: clamp(20px, 4vw, 48px);
+    background: var(--paper);
+    box-shadow: 0 20px 65px rgba(0, 0, 0, 0.18);
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s ease;
+  }
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font: 10px "DM Mono", monospace;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--ink);
+  }
+  .theme-switcher {
+    display: inline-flex;
+    gap: 4px;
+    background: var(--panel);
+    padding: 3px;
+    border: 1px solid var(--line);
+  }
+  .theme-btn {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    padding: 4px 8px;
+    font: 9px "DM Mono", monospace;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  .theme-btn.active {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .masthead {
+    text-align: center;
+    padding: 22px 0 16px;
+    border-bottom: 4px double var(--ink);
+  }
+  .masthead .eyebrow {
+    font: 10px "DM Mono", monospace;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .masthead h1 {
+    font: 800 clamp(44px, 9.5vw, 96px)/0.85 "Playfair Display", Georgia, serif;
+    letter-spacing: -0.055em;
+    margin: 12px 0 10px;
+  }
+  .masthead .strap {
+    font: 10px "DM Mono", monospace;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .lead-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(210px, 0.65fr);
+    gap: clamp(18px, 4vw, 36px);
+    padding: 28px 0 24px;
+    border-bottom: 1px solid var(--ink);
+    align-items: center;
+  }
+  .kicker {
+    color: var(--red);
+    font: 10px "DM Mono", monospace;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+  }
+  .headline {
+    font: 600 clamp(36px, 6.8vw, 72px)/0.98 "Playfair Display", Georgia, serif;
+    letter-spacing: -0.04em;
+    margin: 12px 0 14px;
+  }
+  .headline em {
+    font-style: italic;
+    font-weight: 500;
+    color: var(--red);
+  }
+  .dek {
+    font: 16px/1.6 "Playfair Display", Georgia, serif;
+    max-width: 540px;
+    color: var(--ink);
+    opacity: 0.88;
+  }
+  .seal-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  .seal {
+    aspect-ratio: 1;
+    border: 1.5px solid var(--red);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    width: 196px;
+    color: var(--red);
+    transform: rotate(7deg);
+    position: relative;
+    background: transparent;
+    cursor: pointer;
+    transition: transform 0.25s ease, background 0.25s ease;
+  }
+  .seal:hover {
+    transform: rotate(3deg) scale(1.03);
+    background: var(--red-soft);
+  }
+  .seal.stamped {
+    background: var(--red-soft);
+    transform: rotate(-4deg);
+  }
+  .seal:before, .seal:after {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border: 1px solid var(--red);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .seal:after {
+    inset: 15px;
+    border-style: dashed;
+    opacity: 0.75;
+  }
+  .seal-inner {
+    text-align: center;
+    z-index: 1;
+  }
+  .seal .big {
+    font: 700 62px/0.9 "Playfair Display", Georgia, serif;
+    display: block;
+    letter-spacing: -0.05em;
+  }
+  .seal .small {
+    font: 9px "DM Mono", monospace;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    display: block;
+    margin-top: 8px;
+  }
+  /* Editorial Spot Illustration Box */
+  .illustration-plate {
+    margin: 24px 0 0;
+    padding: 18px 18px 14px;
+    background: var(--white);
+    border: 1px solid var(--ink);
+    position: relative;
+  }
+  .plate-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font: 9px "DM Mono", monospace;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .illustration-stage {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    display: block;
+    cursor: pointer;
+  }
+  .plate-caption {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font: 12px/1.45 "Playfair Display", Georgia, serif;
+    font-style: italic;
+    color: var(--muted);
+  }
+  /* Dateband + Live Rubber Stamp */
+  .dateband {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 16px;
+    padding: 22px 12px;
+    margin-top: 22px;
+    border-top: 1px solid var(--ink);
+    border-bottom: 4px double var(--ink);
+    position: relative;
+  }
+  .dateband .meta {
+    font: 10px "DM Mono", monospace;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .dateband-center {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+  }
+  .dateband .date {
+    font: 600 clamp(24px, 4.2vw, 36px)/1.05 "Playfair Display", Georgia, serif;
+    white-space: nowrap;
+  }
+  .stamp-btn {
+    margin-top: 10px;
+    border: 1.5px solid var(--red);
+    background: transparent;
+    color: var(--red);
+    padding: 7px 14px;
+    font: 10px "DM Mono", monospace;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+  .stamp-btn:hover {
+    background: var(--red);
+    color: #fffaf0;
+  }
+  .stamp-btn.active {
+    background: var(--red);
+    color: #fffaf0;
+  }
+  .dateband-right {
+    text-align: right;
+  }
+  /* Rubber Ink Stamp Overlay */
+  .rubber-stamp {
+    position: absolute;
+    right: 6%;
+    top: 50%;
+    transform: translateY(-50%) rotate(-9deg) scale(1.35);
+    border: 3px double var(--red);
+    color: var(--red);
+    padding: 8px 14px;
+    font: 700 11px/1.25 "DM Mono", monospace;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-align: center;
+    background: rgba(238, 233, 223, 0.88);
+    box-shadow: 0 0 0 1px rgba(155, 52, 45, 0.25);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 4;
+    transition: opacity 0.22s ease, transform 0.26s cubic-bezier(0.2, 0.9, 0.3, 1.15);
+  }
+  [data-theme="evening"] .rubber-stamp {
+    background: rgba(34, 32, 29, 0.9);
+  }
+  .rubber-stamp.visible {
+    opacity: 0.94;
+    transform: translateY(-50%) rotate(-9deg) scale(1);
+  }
+  .rubber-stamp span {
+    display: block;
+    font-size: 9px;
+    font-weight: 400;
+    margin-top: 2px;
+    letter-spacing: 0.12em;
+  }
+  /* Feature Grid */
+  .feature {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 0;
+    margin: 28px 0;
+    border-bottom: 1px solid var(--ink);
+  }
+  .feature-main {
+    padding: 0 28px 26px 0;
+  }
+  .feature-main h2 {
+    font: 600 28px/1.1 "Playfair Display", Georgia, serif;
+    margin: 9px 0 12px;
+  }
+  .feature-main p {
+    font: 14px/1.65 "DM Sans", Arial, sans-serif;
+    color: var(--ink);
+    opacity: 0.85;
+    margin: 8px 0;
+  }
+  .feature-side {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 210px;
+  }
+  .feature-side .quote {
+    font: italic 24px/1.25 "Playfair Display", Georgia, serif;
+  }
+  .feature-side .attribution {
+    font: 10px "DM Mono", monospace;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.72;
+    margin-top: 16px;
+  }
+  /* Family Strip */
+  .people {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 16px 0 26px;
+  }
+  .person {
+    border-top: 3px solid var(--ink);
+    padding: 12px 10px 8px 0;
+  }
+  .person .role {
+    font: 9px "DM Mono", monospace;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 8px;
+  }
+  .person .name {
+    font: 600 21px/1.15 "Playfair Display", Georgia, serif;
+  }
+  .person .note {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 5px;
+  }
+  /* Laika Newsroom Box */
+  .petline {
+    display: grid;
+    grid-template-columns: 112px 1fr auto;
+    align-items: center;
+    gap: 18px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    padding: 16px 20px;
+    margin: 22px 0;
+  }
+  .pet-title {
+    font: 600 22px/1.1 "Playfair Display", Georgia, serif;
+    margin: 4px 0;
+  }
+  .petline p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--ink);
+    opacity: 0.85;
+  }
+  .dispatch-btn {
+    border: 1px solid var(--ink);
+    background: var(--paper);
+    color: var(--ink);
+    padding: 9px 12px;
+    font: 9px "DM Mono", monospace;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  .dispatch-btn:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  /* Interactive Banner & Drawer */
+  .interaction {
+    margin: 28px 0 0;
+    padding: 24px;
+    background: var(--red);
+    color: #fffaf0;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 18px;
+    align-items: center;
+  }
+  .interaction h2 {
+    font: 500 26px/1.12 "Playfair Display", Georgia, serif;
+    margin: 0 0 6px;
+  }
+  .interaction p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0;
+    color: #f6e4dc;
+  }
+  .action {
+    border: 1px solid #fff7e9;
+    background: transparent;
+    color: #fff7e9;
+    padding: 12px 16px;
+    cursor: pointer;
+    font: 10px "DM Mono", monospace;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.2s;
+  }
+  .action:hover {
+    background: #fff7e9;
+    color: var(--red);
+  }
+  .reveal {
+    display: none;
+    padding: 24px;
+    border: 1px solid var(--ink);
+    border-top: 0;
+    background: var(--white);
+  }
+  .reveal.open {
+    display: block;
+  }
+  .reveal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+  .reveal h3 {
+    font: 9px "DM Mono", monospace;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin: 0 0 8px;
+  }
+  .count {
+    font: 700 30px/1.1 "Playfair Display", Georgia, serif;
+  }
+  .count-sub {
+    font: 10px "DM Mono", monospace;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+  .btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .action-dark {
+    border: 1px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+    padding: 10px 13px;
+    cursor: pointer;
+    font: 10px "DM Mono", monospace;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.2s;
+  }
+  .action-dark:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--ink);
+    margin-top: 26px;
+    padding-top: 12px;
+    color: var(--muted);
+    font: 9px "DM Mono", monospace;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 22px;
+    transform: translate(-50%, 16px);
+    background: var(--ink);
+    color: var(--paper);
+    padding: 11px 18px;
+    font: 11px "DM Mono", monospace;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 30;
+    transition: 0.22s ease;
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  @media (max-width: 680px) {
+    .sheet { margin: 0 auto; padding: 18px 16px; box-shadow: none; }
+    .lead-grid { grid-template-columns: 1fr; gap: 18px; }
+    .seal { width: 150px; }
+    .seal .big { font-size: 48px; }
+    .dateband { grid-template-columns: 1fr; text-align: center; gap: 10px; }
+    .dateband-right { text-align: center; }
+    .rubber-stamp {
+      position: static;
+      transform: rotate(-3deg);
+      margin: 8px auto 0;
+      display: none;
+    }
+    .rubber-stamp.visible {
+      display: inline-block;
+      transform: rotate(-3deg) scale(1);
+    }
+    .feature { grid-template-columns: 1fr; }
+    .feature-main { padding: 0 0 20px; }
+    .people { grid-template-columns: 1fr; }
+    .petline { grid-template-columns: 1fr; text-align: left; }
+    .interaction { grid-template-columns: 1fr; }
+    .reveal-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<main class="sheet">
+  <div class="topbar">
+    <span>Vol. I &middot; Special Edition</span>
+    <span>Wednesday, 13 January 2027</span>
+    <div class="theme-switcher" role="group" aria-label="Paper edition theme">
+      <button type="button" class="theme-btn active" data-theme-set="morning">Morning</button>
+      <button type="button" class="theme-btn" data-theme-set="evening">Evening</button>
+      <button type="button" class="theme-btn" data-theme-set="proof">Proof</button>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="eyebrow">An occasional publication from the family desk</div>
+    <h1>THE JANUARY<br>EDITION</h1>
+    <div class="strap">A date. A decision. A printed announcement.</div>
+  </header>
+
+  <section class="lead-grid">
+    <div>
+      <div class="kicker">Front page &middot; Society</div>
+      <h2 class="headline">A new chapter<br>for <em>Shilpa</em><br>&amp; Vineeth.</h2>
+      <p class="dek">One small notice for the calendar: Shilpa Sheeja Raj Hari and Vineeth Kumar are getting married on Wednesday, 13 January 2027 in Kerala.</p>
+    </div>
+    <div class="seal-wrap">
+      <button type="button" class="seal" id="sealBtn" aria-label="Stamp 13 January 2027 onto your calendar">
+        <span class="seal-inner">
+          <span class="big">13</span>
+          <span class="small">January<br>2027 &middot; Kerala</span>
+        </span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Refined Editorial Spot Illustration -->
+  <figure class="illustration-plate">
+    <div class="plate-header">
+      <span>Fig. 01 &middot; Editorial Dispatch</span>
+      <span>Tap illustration for a note</span>
+    </div>
+    <svg id="coupleSvg" class="illustration-stage" viewBox="0 0 720 270" role="img" aria-label="Editorial fashion sketch of Shilpa, Vineeth, and their golden retriever Laika">
+      <!-- Subtle warm backdrop arch & botanical line art -->
+      <rect x="16" y="12" width="688" height="246" fill="none" stroke="currentColor" stroke-opacity="0.14" stroke-width="1"/>
+      <path d="M235 248 V115 C235 55 485 55 485 115 V248" fill="#9b342d" fill-opacity="0.07" stroke="#9b342d" stroke-opacity="0.3" stroke-width="1.2"/>
+      <!-- Minimalist Kerala botanical fronds (left & right) -->
+      <g stroke="#201f1b" stroke-opacity="0.32" stroke-width="1.3" fill="none" stroke-linecap="round">
+        <path d="M92 248 C96 190 112 145 138 108"/>
+        <path d="M104 195 C84 185 72 172 66 158"/>
+        <path d="M112 170 C130 158 144 148 154 134"/>
+        <path d="M122 145 C102 136 90 124 85 110"/>
+        <path d="M626 248 C620 192 604 146 578 112"/>
+        <path d="M614 196 C634 186 646 173 652 159"/>
+        <path d="M604 170 C586 158 572 148 562 134"/>
+        <path d="M594 145 C614 136 626 124 631 110"/>
+      </g>
+
+      <!-- Ground editorial rule -->
+      <line x1="64" y1="248" x2="656" y2="248" stroke="currentColor" stroke-width="1.5"/>
+
+      <!-- VINEETH (Standing slightly taller on right-center, smart-casual rolled-sleeve shirt) -->
+      <g transform="translate(362, 34)">
+        <!-- Trousers -->
+        <path d="M28 134 L24 214 L42 214 L47 162 L52 214 L70 214 L66 134 Z" fill="#2c353d" stroke="#201f1b" stroke-width="1.5"/>
+        <!-- Smart-casual chambray/olive overshirt -->
+        <path d="M20 74 C20 64 32 58 47 58 C62 58 74 64 74 74 L78 136 L16 136 Z" fill="#5e6f64" stroke="#201f1b" stroke-width="1.5"/>
+        <!-- Crisp inner tee V-neck -->
+        <path d="M38 59 L47 78 L56 59 Z" fill="#f7f4ed" stroke="#201f1b" stroke-width="1.2"/>
+        <!-- Left arm resting calmly -->
+        <path d="M20 74 L11 116 L21 119 L27 86" fill="#5e6f64" stroke="#201f1b" stroke-width="1.4"/>
+        <circle cx="15" cy="121" r="4.5" fill="#c98e6b" stroke="#201f1b" stroke-width="1.2"/>
+        <!-- Right arm bent holding coffee/notebook -->
+        <path d="M74 74 L84 108 L64 116 L60 107 L72 102 L67 84" fill="#5e6f64" stroke="#201f1b" stroke-width="1.4"/>
+        <!-- Neck & Head -->
+        <rect x="41" y="45" width="12" height="15" rx="4" fill="#c98e6b" stroke="#201f1b" stroke-width="1.3"/>
+        <path d="M33 27 C33 14 61 14 61 27 L60 39 C60 47 54 51 47 51 C40 51 34 47 34 39 Z" fill="#c98e6b" stroke="#201f1b" stroke-width="1.5"/>
+        <!-- Styled dark hair & neat beard line -->
+        <path d="M32 28 C31 14 44 10 56 13 C64 15 64 24 61 29 C58 21 41 20 32 28 Z" fill="#201f1b"/>
+        <path d="M35 38 C37 47 42 50 47 50 C52 50 57 47 59 38" fill="none" stroke="#201f1b" stroke-width="1.6" stroke-linecap="round"/>
+        <!-- Minimal editorial facial features -->
+        <circle cx="42" cy="31" r="1.4" fill="#201f1b"/>
+        <circle cx="52" cy="31" r="1.4" fill="#201f1b"/>
+        <path d="M43 40 Q47 43 51 40" fill="none" stroke="#201f1b" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+
+      <!-- SHILPA (Petite proportion beside Vineeth, round face, wavy long hair, rust-terracotta blazer + cream trousers) -->
+      <g transform="translate(274, 58)">
+        <!-- Long flowing wavy dark hair (back layer) -->
+        <path d="M22 24 C10 42 12 72 8 98 C16 102 24 98 26 90 L64 90 C66 98 74 102 82 98 C78 72 80 42 68 24 Z" fill="#201f1b"/>
+        <!-- Tailored wide-leg cream trousers -->
+        <path d="M28 124 L24 190 L43 190 L45 148 L47 190 L66 190 L62 124 Z" fill="#f7f4ed" stroke="#201f1b" stroke-width="1.5"/>
+        <!-- Rust-terracotta relaxed blazer -->
+        <path d="M22 64 C22 55 32 50 45 50 C58 50 68 55 68 64 L72 126 L18 126 Z" fill="#9b342d" stroke="#201f1b" stroke-width="1.5"/>
+        <!-- Inner cream blouse & lapel lines -->
+        <path d="M37 50 L45 78 L53 50 Z" fill="#f7f4ed" stroke="#201f1b" stroke-width="1.2"/>
+        <path d="M35 51 L41 76 M55 51 L49 76" stroke="#201f1b" stroke-width="1.2"/>
+        <!-- Arms -->
+        <path d="M22 64 L14 104 L23 106 L28 76" fill="#9b342d" stroke="#201f1b" stroke-width="1.4"/>
+        <path d="M68 64 L77 102 L68 105 L62 76" fill="#9b342d" stroke="#201f1b" stroke-width="1.4"/>
+        <!-- Neck & Round Face -->
+        <rect x="40" y="40" width="10" height="12" rx="4" fill="#d49b78" stroke="#201f1b" stroke-width="1.3"/>
+        <circle cx="45" cy="27" r="14.5" fill="#d49b78" stroke="#201f1b" stroke-width="1.5"/>
+        <!-- Wavy hair framing face -->
+        <path d="M30 27 C30 13 60 13 60 27 C55 19 37 19 30 27 Z" fill="#201f1b"/>
+        <path d="M30 25 C25 38 28 54 22 68" fill="none" stroke="#201f1b" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M60 25 C65 38 62 54 68 68" fill="none" stroke="#201f1b" stroke-width="3.2" stroke-linecap="round"/>
+        <!-- Warm editorial expression -->
+        <circle cx="40.5" cy="27" r="1.4" fill="#201f1b"/>
+        <circle cx="49.5" cy="27" r="1.4" fill="#201f1b"/>
+        <path d="M41 33 Q45 36.5 49 33" fill="none" stroke="#201f1b" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+
+      <!-- LAIKA / LYKAMOL (Golden Retriever seated proudly beside Shilpa) -->
+      <g transform="translate(188, 152)">
+        <!-- Wagging golden tail -->
+        <path d="M16 74 Q-2 60 4 44" fill="none" stroke="#c8923e" stroke-width="7" stroke-linecap="round"/>
+        <path d="M16 74 Q-2 60 4 44" fill="none" stroke="#201f1b" stroke-width="1.4" stroke-linecap="round"/>
+        <!-- Golden Retriever torso & feathered chest -->
+        <path d="M22 44 C20 28 46 26 52 44 L58 95 L18 95 Z" fill="#d9a44b" stroke="#201f1b" stroke-width="1.5"/>
+        <path d="M35 42 C44 46 47 62 42 74" fill="none" stroke="#f3dfb6" stroke-width="5" stroke-linecap="round"/>
+        <!-- Front paws -->
+        <path d="M34 62 L34 95 M45 62 L45 95" stroke="#201f1b" stroke-width="1.5" stroke-linecap="round"/>
+        <!-- Red editorial press neckerchief -->
+        <path d="M26 37 L50 39 L40 50 Z" fill="#9b342d" stroke="#201f1b" stroke-width="1.3"/>
+        <!-- Head, muzzle & floppy retriever ears -->
+        <circle cx="38" cy="24" r="14" fill="#d9a44b" stroke="#201f1b" stroke-width="1.5"/>
+        <ellipse cx="48" cy="27" rx="8" ry="6" fill="#e5b869" stroke="#201f1b" stroke-width="1.3"/>
+        <!-- Floppy ear -->
+        <path d="M26 18 C19 22 19 36 26 39 C30 35 30 24 26 18 Z" fill="#b87f2d" stroke="#201f1b" stroke-width="1.4"/>
+        <!-- Nose, eye & happy smile -->
+        <circle cx="54" cy="25" r="2.4" fill="#201f1b"/>
+        <circle cx="41" cy="21" r="1.6" fill="#201f1b"/>
+        <path d="M46 31 Q50 34 53 30" fill="none" stroke="#201f1b" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+    </svg>
+    <figcaption class="plate-caption">
+      <span id="plateNote">Shilpa, Vineeth &amp; Laika (Chief of Household Affairs) — sketched for the January front page.</span>
+      <span>Illustration desk &middot; 2027</span>
+    </figcaption>
+  </figure>
+
+  <!-- Date Band with Interactive Rubber Ink Stamp -->
+  <section class="dateband" id="dateBand">
+    <div class="meta">The date has<br>been set</div>
+    <div class="dateband-center">
+      <div class="date">13 January 2027</div>
+      <button type="button" class="stamp-btn" id="stampBtn">Stamp the Date</button>
+    </div>
+    <div class="meta dateband-right">Wednesday<br>Kerala &middot; India</div>
+
+    <div class="rubber-stamp" id="rubberStamp" aria-live="polite">
+      SAVED TO CALENDAR
+      <span>13 JAN 2027 &middot; KERALA</span>
+    </div>
+  </section>
+
+  <!-- Principal Parties -->
+  <section class="feature">
+    <div class="feature-main">
+      <div class="kicker">The principal parties</div>
+      <h2>Two names.<br>One announcement.</h2>
+      <p><strong>Shilpa Sheeja Raj Hari</strong><br>and<br><strong>Vineeth Kumar</strong></p>
+      <p>A formal update from the people concerned to share the happy news with friends and well-wishers. Further editorial commentary has been deemed unnecessary.</p>
+    </div>
+    <aside class="feature-side">
+      <div class="quote">&ldquo;Please adjust your calendars. The news has been made official.&rdquo;</div>
+      <div class="attribution">&mdash; The January Edition, newsroom</div>
+    </aside>
+  </section>
+
+  <!-- Family Circle -->
+  <section aria-label="Family">
+    <div class="kicker">Acknowledgements &middot; The home desk</div>
+    <div class="people">
+      <div class="person">
+        <div class="role">With love</div>
+        <div class="name">Hari G</div>
+        <div class="note">Family circle</div>
+      </div>
+      <div class="person">
+        <div class="role">With love</div>
+        <div class="name">Sheeja Raj T</div>
+        <div class="note">Family circle</div>
+      </div>
+      <div class="person">
+        <div class="role">In the picture</div>
+        <div class="name">Sanjay</div>
+        <div class="note">Family circle</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Laika Newsroom Vignette -->
+  <section class="petline">
+    <svg width="104" height="84" viewBox="0 0 104 84" role="img" aria-label="Laika the golden retriever wearing reading glasses beside a typewriter">
+      <rect x="6" y="48" width="52" height="26" rx="4" fill="#201f1b"/>
+      <rect x="14" y="34" width="36" height="16" fill="#f7f4ed" stroke="#201f1b" stroke-width="1.4"/>
+      <line x1="20" y1="40" x2="44" y2="40" stroke="#9b342d" stroke-width="1.5"/>
+      <line x1="20" y1="45" x2="38" y2="45" stroke="#201f1b" stroke-width="1.2"/>
+      <!-- Golden Retriever Bust -->
+      <circle cx="76" cy="36" r="18" fill="#d9a44b" stroke="#201f1b" stroke-width="1.5"/>
+      <path d="M60 27 C52 33 53 50 61 53 C65 48 65 34 60 27 Z" fill="#b87f2d" stroke="#201f1b" stroke-width="1.4"/>
+      <path d="M92 27 C100 33 99 50 91 53 C87 48 87 34 92 27 Z" fill="#b87f2d" stroke="#201f1b" stroke-width="1.4"/>
+      <!-- Round reading glasses -->
+      <circle cx="70" cy="34" r="5.5" fill="none" stroke="#201f1b" stroke-width="1.5"/>
+      <circle cx="83" cy="34" r="5.5" fill="none" stroke="#201f1b" stroke-width="1.5"/>
+      <line x1="75.5" y1="34" x2="77.5" y2="34" stroke="#201f1b" stroke-width="1.5"/>
+      <circle cx="76.5" cy="43" r="2.8" fill="#201f1b"/>
+      <path d="M72 48 Q76.5 52 81 48" fill="none" stroke="#201f1b" stroke-width="1.4" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <div class="kicker">Special mention &middot; Household affairs</div>
+      <div class="pet-title">Lykamol (Laika)</div>
+      <p id="laikaQuote">Chief of cuddles, golden retriever in residence, and unofficial editor-in-chief.</p>
+    </div>
+    <button type="button" class="dispatch-btn" id="laikaBtn">Next Dispatch &rarr;</button>
+  </section>
+
+  <!-- Expandable Notice Drawer -->
+  <section class="interaction">
+    <div>
+      <h2>That is the news.</h2>
+      <p>Open the small-print notice for the live countdown, calendar link, and a copyable announcement.</p>
+    </div>
+    <button class="action" id="toggleBtn" type="button" aria-expanded="false" aria-controls="moreDrawer">Open the notice &nearr;</button>
+  </section>
+
+  <section class="reveal" id="moreDrawer" aria-hidden="true">
+    <div class="reveal-grid">
+      <div>
+        <h3>Countdown to publication day</h3>
+        <div class="count" id="countdown">&mdash;</div>
+        <div class="count-sub" id="countdownDetail">Wednesday, 13 January 2027 &middot; Kerala</div>
+      </div>
+      <div>
+        <h3>For the record</h3>
+        <p style="font:15px/1.55 'Playfair Display',Georgia,serif;margin:0">Shilpa Sheeja Raj Hari &amp; Vineeth Kumar<br>Wednesday, 13 January 2027 &middot; Kerala</p>
+        <div class="btn-row">
+          <a class="action-dark" id="gcalLink" target="_blank" rel="noopener noreferrer">Google Calendar &nearr;</a>
+          <button class="action-dark" id="icsBtn" type="button">Download .ICS</button>
+          <button class="action-dark" id="copyBtn" type="button">Copy Notice</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>End of special edition</span>
+    <span>Published for the record &middot; 2027</span>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Done</div>
+
+<script>
+  (function () {
+    var toastEl = document.getElementById("toast");
+    var toastTimer = null;
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        toastEl.classList.remove("show");
+      }, 2400);
+    }
+
+    // 1. Theme Switcher
+    var themeButtons = document.querySelectorAll("[data-theme-set]");
+    themeButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var mode = btn.getAttribute("data-theme-set");
+        if (mode === "morning") {
+          document.documentElement.removeAttribute("data-theme");
+        } else {
+          document.documentElement.setAttribute("data-theme", mode);
+        }
+        themeButtons.forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+      });
+    });
+
+    // 2. Tactile Rubber Ink Stamp
+    var stampBtn = document.getElementById("stampBtn");
+    var sealBtn = document.getElementById("sealBtn");
+    var rubberStamp = document.getElementById("rubberStamp");
+    var isStamped = false;
+
+    function toggleStamp() {
+      isStamped = !isStamped;
+      if (isStamped) {
+        rubberStamp.classList.add("visible");
+        stampBtn.classList.add("active");
+        sealBtn.classList.add("stamped");
+        stampBtn.textContent = "✓ Date Stamped";
+        showToast("13 January 2027 stamped onto the edition");
+      } else {
+        rubberStamp.classList.remove("visible");
+        stampBtn.classList.remove("active");
+        sealBtn.classList.remove("stamped");
+        stampBtn.textContent = "Stamp the Date";
+        showToast("Stamp cleared");
+      }
+    }
+
+    stampBtn.addEventListener("click", toggleStamp);
+    sealBtn.addEventListener("click", toggleStamp);
+
+    // 3. Illustration Caption Interaction
+    var plateNotes = [
+      "Shilpa, Vineeth & Laika (Chief of Household Affairs) — sketched for the January front page.",
+      "Editorial note: Smart-casual attire approved; golden retriever supervision mandatory.",
+      "Filed from Kerala: One date on the calendar, two names on the masthead."
+    ];
+    var noteIdx = 0;
+    document.getElementById("coupleSvg").addEventListener("click", function () {
+      noteIdx = (noteIdx + 1) % plateNotes.length;
+      document.getElementById("plateNote").textContent = plateNotes[noteIdx];
+    });
+
+    // 4. Laika Newsroom Dispatches
+    var dispatches = [
+      "Chief of cuddles, golden retriever in residence, and unofficial editor-in-chief.",
+      "Press bulletin: Laika has reviewed the headline and requested extra treats.",
+      "Editorial desk: All treat deliveries to Kerala will be inspected personally by Lykamol.",
+      "Correction: The golden retriever insists she deserves top billing on page one."
+    ];
+    var dispatchIdx = 0;
+    document.getElementById("laikaBtn").addEventListener("click", function () {
+      dispatchIdx = (dispatchIdx + 1) % dispatches.length;
+      document.getElementById("laikaQuote").textContent = dispatches[dispatchIdx];
+    });
+
+    // 5. Notice Drawer Toggle
+    var toggleBtn = document.getElementById("toggleBtn");
+    var moreDrawer = document.getElementById("moreDrawer");
+    toggleBtn.addEventListener("click", function () {
+      var open = moreDrawer.classList.toggle("open");
+      toggleBtn.setAttribute("aria-expanded", String(open));
+      moreDrawer.setAttribute("aria-hidden", String(!open));
+      toggleBtn.innerHTML = open ? "Close the notice &times;" : "Open the notice &nearr;";
+      if (open) {
+        moreDrawer.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    });
+
+    // 6. Live Countdown (IST)
+    function updateCountdown() {
+      var target = new Date("2027-01-13T00:00:00+05:30").getTime();
+      var diff = target - Date.now();
+      var countEl = document.getElementById("countdown");
+      var detailEl = document.getElementById("countdownDetail");
+      if (diff <= 0) {
+        countEl.textContent = "Today";
+        detailEl.textContent = "13 January 2027 — Publication Day";
+        return;
+      }
+      var days = Math.floor(diff / 86400000);
+      var hours = Math.floor((diff % 86400000) / 3600000);
+      var mins = Math.floor((diff % 3600000) / 60000);
+      countEl.textContent = days + " days";
+      detailEl.textContent = days + "d " + hours + "h " + mins + "m remaining (IST)";
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 30000);
+
+    // 7. Google Calendar & .ICS File Download (Announcement only, no venue)
+    var gcalUrl = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+      "&text=" + encodeURIComponent("Shilpa & Vineeth — Wedding Announcement") +
+      "&dates=20270113/20270114" +
+      "&details=" + encodeURIComponent("The January Edition: Shilpa Sheeja Raj Hari & Vineeth Kumar are getting married on Wednesday, 13 January 2027 in Kerala.");
+    document.getElementById("gcalLink").href = gcalUrl;
+
+    document.getElementById("icsBtn").addEventListener("click", function () {
+      var icsLines = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//The January Edition//EN",
+        "BEGIN:VEVENT",
+        "UID:january-edition-20270113@shilpa-vineeth",
+        "DTSTAMP:20261201T000000Z",
+        "DTSTART;VALUE=DATE:20270113",
+        "DTEND;VALUE=DATE:20270114",
+        "SUMMARY:Shilpa & Vineeth — Wedding Announcement",
+        "DESCRIPTION:The January Edition: Shilpa Sheeja Raj Hari & Vineeth Kumar are getting married on Wednesday, 13 January 2027 in Kerala.",
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ].join("\r\n");
+
+      var blob = new Blob([icsLines], { type: "text/calendar;charset=utf-8" });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = "shilpa-vineeth-13-jan-2027.ics";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Calendar file (.ics) downloaded");
+    });
+
+    // 8. Copy Announcement
+    document.getElementById("copyBtn").addEventListener("click", function () {
+      var text = "The January Edition — Shilpa Sheeja Raj Hari & Vineeth Kumar are getting married on Wednesday, 13 January 2027 (Kerala).";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          showToast("Announcement copied to clipboard");
+        }).catch(function () {
+          showToast(text);
+        });
+      } else {
+        showToast(text);
+      }
+    });
+  })();
+</script>
+</body>
+</html>
